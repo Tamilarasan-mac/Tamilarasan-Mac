@@ -19,16 +19,13 @@ I enjoy designing REST APIs, working with microservices, and exploring practical
 MISSION: Build practical software, strengthen engineering fundamentals, and keep learning through real-world projects.
 
 <div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="min(100%, 420px)" alt="Animated developer coding at a computer"/>
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Animated developer coding at a computer"/>
 </div>02 // TECH ARSENAL
-<div align="center">LANGUAGES
-<img src="https://skillicons.dev/icons?i=java,mysql&theme=dark" alt="Java and SQL"/>
-BACKEND & FRAMEWORKS
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" alt="Spring, Hibernate and Maven"/>
-DATABASE & INFRASTRUCTURE
-<img src="https://skillicons.dev/icons?i=postgres,docker&theme=dark" alt="PostgreSQL and Docker"/>
-DEVELOPER TOOLS
-<img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark" alt="Git, GitHub, Postman, IntelliJ IDEA and VS Code"/></div>Core technologies
+<div align="center"><p><strong>LANGUAGES</strong></p>
+<p><img src="https://skillicons.dev/icons?i=java,mysql&theme=dark" alt="Java and SQL"/></p><p><strong>BACKEND &amp; FRAMEWORKS</strong></p>
+<p><img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" alt="Spring, Hibernate and Maven"/></p><p><strong>DATABASE &amp; INFRASTRUCTURE</strong></p>
+<p><img src="https://skillicons.dev/icons?i=postgres,docker&theme=dark" alt="PostgreSQL and Docker"/></p><p><strong>DEVELOPER TOOLS</strong></p>
+<p><img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark" alt="Git, GitHub, Postman, IntelliJ IDEA and VS Code"/></p></div>Core technologies
 Area	Technologies
 Languages	Java, SQL
 Backend	Spring Boot, REST APIs, Hibernate, Spring Data JPA
