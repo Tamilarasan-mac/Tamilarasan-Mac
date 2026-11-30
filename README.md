@@ -1,184 +1,82 @@
-# 🎮 TAMIlARASAN R | BACKEND DEVELOPER
+<div align="center"><!-- PS5-inspired profile header -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050A18,45:123B75,100:00A8FF&height=190&section=header&text=TAMILARASAN%20R&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=BACKEND%20DEVELOPER%20%7C%20JAVA%20%7C%20SPRING%20BOOT&descAlignY=60&descSize=16" width="100%" alt="Futuristic blue developer banner"/><a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Building+reliable+backend+systems;Java+%7C+Spring+Boot+%7C+Microservices;Exploring+RAG%2C+Spring+AI+%26+MCP;Turning+ideas+into+working+software" alt="Animated typing introduction"/>
+</a>
+BACKEND DEVELOPER · JAVA ENGINEERING · AI-POWERED APPLICATIONS
+<p>
+  <img src="https://img.shields.io/badge/FOCUS-Backend%20Development-0B1F3A?style=for-the-badge&labelColor=050A18" alt="Backend Development"/>
+  <img src="https://img.shields.io/badge/LOCATION-Chennai%2C%20India-0B1F3A?style=for-the-badge&labelColor=050A18" alt="Chennai, India"/>
+  <img src="https://img.shields.io/badge/STATUS-Always%20Learning-0B1F3A?style=for-the-badge&labelColor=050A18" alt="Always learning"/>
+</p></div>01 // PLAYER PROFILE
+Hi, I'm Tamilarasan R 👋
+
+I'm a Java backend developer focused on building secure, reliable applications with Java 17/21, Spring Boot, and PostgreSQL.
+
+I enjoy designing REST APIs, working with microservices, and exploring practical AI integrations. My projects include:
+- A finance platform with a double-entry accounting engine.
+- A document Q&A service using Spring AI, RAG, and pgvector.
+- A Spring Cloud microservices demonstration.
+MISSION: Build practical software, strengthen engineering fundamentals, and keep learning through real-world projects.
 
 <div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="min(100%, 420px)" alt="Animated developer coding at a computer"/>
+</div>02 // TECH ARSENAL
+<div align="center">LANGUAGES
+<img src="https://skillicons.dev/icons?i=java,mysql&theme=dark" alt="Java and SQL"/>
+BACKEND & FRAMEWORKS
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" alt="Spring, Hibernate and Maven"/>
+DATABASE & INFRASTRUCTURE
+<img src="https://skillicons.dev/icons?i=postgres,docker&theme=dark" alt="PostgreSQL and Docker"/>
+DEVELOPER TOOLS
+<img src="https://skillicons.dev/icons?i=git,github,postman,idea,vscode&theme=dark" alt="Git, GitHub, Postman, IntelliJ IDEA and VS Code"/></div>Core technologies
+Area	Technologies
+Languages	Java, SQL
+Backend	Spring Boot, REST APIs, Hibernate, Spring Data JPA
+Architecture	Microservices, Spring Cloud
+AI / RAG	Spring AI, RAG, MCP
+Database	PostgreSQL, pgvector, H2
+Tools	Git, GitHub, Docker, Postman, IntelliJ IDEA, VS Code, Maven
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050A18,50:101D40,100:0070F3&height=200&section=header&text=BACKEND%20DEVELOPER&fontSize=38&fontColor=FFFFFF&fontAlignY=45&desc=BUILDING%20THE%20ENGINE%20BEHIND%20THE%20EXPERIENCE&descSize=12&descAlignY=68&animation=fadeIn" width="100%" />
 
-### ⚡ Java | Spring Boot | Microservices | AI Engineering
-
-*Turning complex ideas into scalable backend systems.*
-
-[![GitHub](https://img.shields.io/badge/GitHub-050A18?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tamilarasan-mac)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tamilarasan-r-79640a413/)
-[![Email](https://img.shields.io/badge/Email-0070F3?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:tamilarasanrajendran@outlook.com)
-
-📍 Chennai, India
-
+03 // DEVELOPER LOADOUT
+- ☕ Develop backend applications using Java and Spring Boot.
+- 🔗 Design and implement RESTful APIs.
+- 🗄️ Work with PostgreSQL and Spring Data JPA.
+- 🏗️ Build microservices using Spring Cloud.
+- 🐳 Containerize applications with Docker.
+- 🔧 Manage source code using Git and GitHub.
+- 📬 Test and document APIs with Postman.
+- 📚 Continuously improve through DSA and System Design.
+04 // FEATURED PROJECT
+<div align="center"><a href="https://github.com/Tamilarasan-mac/Finance-Collection-Management-Case-Study">
+  <img src="https://img.shields.io/badge/FCMS-Financial%20Collection%20Management%20System-0878D1?style=for-the-badge&logo=github&logoColor=white" alt="FCMS Financial Collection Management System"/>
+</a>A finance and collection management platform
 </div>
+Backend: Java 17 · Spring Boot 3.3.5 · Spring Security + JWT · Maven · PostgreSQL · Flyway · MapStruct · Lombok
 
----
+Frontend: React 18 · TypeScript · Vite · Tailwind CSS · Axios · React Hook Form + Zod · Recharts
 
-## 👨‍💻 PLAYER PROFILE
+Key implementation highlights
+- Modular monolith architecture with clean domain separation across user, contact, loan, collection, ledger, journal, transaction, dashboard, and report modules.
+- Full audit trail (created_by, updated_by, timestamps) through a shared Auditable base class.
+- Role-based access control with method-level @PreAuthorize security.
+- Database schema managed through 9 Flyway migrations (V1–V9), validated against Hibernate (ddl-auto: validate).
+- Environment-configurable secrets: DB_PASSWORD, JWT_SECRET.
+<div align="center"><a href="https://github.com/Tamilarasan-mac/Finance-Collection-Management-Case-Study">OPEN PROJECT ↗</a>
+</div>05 // GITHUB ACTIVITY
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Tamilarasan-mac&show_icons=true&hide_border=true&bg_color=050A18&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&rank_icon=github" alt="GitHub profile statistics"/><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tamilarasan-mac&layout=compact&hide_border=true&bg_color=050A18&title_color=38BDF8&text_color=E2E8F0" alt="Most used programming languages"/><img src="https://streak-stats.demolab.com?user=Tamilarasan-mac&hide_border=true&background=050A18&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8&sideLabels=E2E8F0&dates=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak"/></div>06 // CONNECT
+<div align="center"><a href="mailto:tamilarasanrajendran@outlook.com">
+  <img src="https://img.shields.io/badge/EMAIL-Contact%20Me-0B1F3A?style=for-the-badge&logo=microsoftoutlook&logoColor=38BDF8" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/tamilarasan-r-79640a413/">
+  <img src="https://img.shields.io/badge/LINKEDIN-Connect-0B1F3A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/Tamilarasan-mac">
+  <img src="https://img.shields.io/badge/GITHUB-Follow-0B1F3A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub"/>
+</a>
 
-```yaml
-Name: Tamilarasan R
-Role: Java Backend Developer
-Education: BCA (2023)
-Location: Chennai, India
-Focus:
-  - Backend Development
-  - REST API Engineering
-  - Microservices Architecture
-  - Generative AI & RAG
-Currently Exploring:
-  - Spring AI
-  - Model Context Protocol (MCP)
-  - Cloud Technologies
-  - System Design
-```
 
-I'm a Java Backend Developer focused on building secure, scalable and reliable applications using Java, Spring Boot and PostgreSQL.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00A8FF,55:123B75,100:050A18&height=110&section=footer" width="100%" alt="Blue futuristic footer"/>“Code is like magic — if you know the spell, you can build anything.” ⚡
 
-I enjoy designing REST APIs, developing microservices, implementing database-driven applications and exploring AI-powered backend solutions.
-
-My development journey includes a Financial Collection Management System, a Document Intelligence RAG application and Spring Cloud microservices.
-
----
-
-## 🛠️ TECH ARSENAL
-
-### 💻 Programming Languages
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-
-### ⚙️ Backend Engineering
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-0070F3?style=for-the-badge)
-![Microservices](https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge)
-
-### 🤖 AI & Intelligent Systems
-
-![Spring AI](https://img.shields.io/badge/Spring_AI-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG-6C63FF?style=for-the-badge)
-![MCP](https://img.shields.io/badge/MCP-20232A?style=for-the-badge)
-
-### 🗄️ Database Technologies
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=for-the-badge)
-![H2](https://img.shields.io/badge/H2_Database-003B57?style=for-the-badge)
-
-### 🔧 Development Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![pgAdmin](https://img.shields.io/badge/pgAdmin-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-
----
-
-## 🚀 FEATURED PROJECT
-
-### 🏆 01. Financial Collection Management System
-
-[![FCMS](https://img.shields.io/badge/PROJECT-FCMS-0070F3?style=for-the-badge&logo=github)](https://github.com/Tamilarasan-mac/Finance-Collection-Management-Case-Study)
-
-**A full-stack financial collection and management platform.**
-
-**Backend Stack**
-
-Java 17 · Spring Boot 3.3.5 · Spring Security · JWT · PostgreSQL · Flyway · MapStruct · Lombok
-
-**Frontend Stack**
-
-React 18 · TypeScript · Vite · Tailwind CSS · Axios · React Hook Form · Zod · Recharts
-
-**Key Engineering Features**
-
-- Modular monolith architecture with clean domain separation.
-- Role-based access control using Spring Security and JWT.
-- Financial modules for loans, collections, contacts, ledgers and transactions.
-- Double-entry accounting and journal management.
-- Database versioning using Flyway migrations.
-- Auditing with created_by, updated_by and timestamps.
-- Environment-based configuration for sensitive credentials.
-
-[![Explore Repository](https://img.shields.io/badge/EXPLORE_PROJECT-0070F3?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Tamilarasan-mac/Finance-Collection-Management-Case-Study)
-
----
-
-## 🧠 ENGINEERING INTERESTS
-
-| Area | Focus |
-|---|---|
-| Backend Development | Java, Spring Boot, REST APIs |
-| Architecture | MVC, Modular Monolith, Microservices |
-| Persistence | JPA, Hibernate, PostgreSQL |
-| Security | Spring Security, JWT, RBAC |
-| AI Engineering | Spring AI, RAG, MCP |
-| DevOps | Docker, Docker Compose |
-| Problem Solving | DSA, OOP, System Design |
-
----
-
-## 🎯 CURRENT MISSION
-
-```text
-[████████████████████] Java & Spring Boot
-[████████████████░░░░] Microservices
-[██████████████░░░░░░] AI & RAG Engineering
-[████████████░░░░░░░░] Cloud & DevOps
-[██████████░░░░░░░░░░] System Design
-```
-
-*Continuously learning, building and improving.*
-
----
-
-## 📊 GITHUB ACTIVITY
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Tamilarasan-mac&show_icons=true&theme=github_dark&hide_border=true&title_color=58A6FF&icon_color=0070F3" width="48%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tamilarasan-mac&layout=compact&theme=github_dark&hide_border=true&title_color=58A6FF" width="48%" />
-
-<img src="https://streak-stats.demolab.com?user=Tamilarasan-mac&theme=github-dark-blue&hide_border=true" width="70%" />
-
-</div>
-
----
-
-## 🤝 CONNECT WITH ME
-
-<div align="center">
-
-**Let's build something powerful together.**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/tamilarasan-r-79640a413/)
-
-[![Email](https://img.shields.io/badge/Email-Contact_Me-0070F3?style=for-the-badge&logo=microsoftoutlook)](mailto:tamilarasanrajendran@outlook.com)
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0070F3,100:050A18&height=120&section=footer" width="100%" />
-
-### ⚡ THINK. CODE. BUILD. REPEAT.
-
-*“Great software is built one line of code at a time.”*
-
+<sub>PLAYER 01 · JAVA BACKEND DEVELOPER · ALWAYS BUILDING</sub>
 </div>
